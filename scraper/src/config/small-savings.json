@@ -1,0 +1,140 @@
+{
+  "_comment": "Government small savings scheme rates. These are set each quarter by Finance Ministry (DEA) notification and have no machine-readable official source, so this file is maintained by hand. When a new quarter's notification is out, update the rates, effectiveFrom, effectiveTo and notification fields.",
+  "effectiveFrom": "2026-07-01",
+  "effectiveTo": "2026-09-30",
+  "notification": "Ministry of Finance (DEA) notification of 30 June 2026 for the July-September 2026 quarter (rates unchanged for the ninth consecutive quarter)",
+  "schemes": [
+    {
+      "id": "posa",
+      "name": "Post Office Savings Account",
+      "rate": 4.0,
+      "tenure": "No lock-in",
+      "minInvestment": 500,
+      "maxInvestment": null,
+      "interestPayout": "Annually credited",
+      "taxBenefit": "Interest up to ₹10,000 deductible under 80TTA",
+      "eligibility": "Any resident Indian"
+    },
+    {
+      "id": "td-1y",
+      "name": "Post Office Time Deposit (1 year)",
+      "rate": 6.9,
+      "tenure": "1 year",
+      "minInvestment": 1000,
+      "maxInvestment": null,
+      "interestPayout": "Compounded quarterly, paid annually",
+      "taxBenefit": null,
+      "eligibility": "Any resident Indian"
+    },
+    {
+      "id": "td-2y",
+      "name": "Post Office Time Deposit (2 years)",
+      "rate": 7.0,
+      "tenure": "2 years",
+      "minInvestment": 1000,
+      "maxInvestment": null,
+      "interestPayout": "Compounded quarterly, paid annually",
+      "taxBenefit": null,
+      "eligibility": "Any resident Indian"
+    },
+    {
+      "id": "td-3y",
+      "name": "Post Office Time Deposit (3 years)",
+      "rate": 7.1,
+      "tenure": "3 years",
+      "minInvestment": 1000,
+      "maxInvestment": null,
+      "interestPayout": "Compounded quarterly, paid annually",
+      "taxBenefit": null,
+      "eligibility": "Any resident Indian"
+    },
+    {
+      "id": "td-5y",
+      "name": "Post Office Time Deposit (5 years)",
+      "rate": 7.5,
+      "tenure": "5 years",
+      "minInvestment": 1000,
+      "maxInvestment": null,
+      "interestPayout": "Compounded quarterly, paid annually",
+      "taxBenefit": "Section 80C",
+      "eligibility": "Any resident Indian"
+    },
+    {
+      "id": "rd",
+      "name": "Post Office Recurring Deposit (5 years)",
+      "rate": 6.7,
+      "tenure": "5 years",
+      "minInvestment": 100,
+      "maxInvestment": null,
+      "interestPayout": "Compounded quarterly, paid at maturity",
+      "taxBenefit": null,
+      "eligibility": "Any resident Indian; minimum is per month"
+    },
+    {
+      "id": "mis",
+      "name": "Post Office Monthly Income Scheme",
+      "rate": 7.4,
+      "tenure": "5 years",
+      "minInvestment": 1000,
+      "maxInvestment": 900000,
+      "interestPayout": "Monthly",
+      "taxBenefit": null,
+      "eligibility": "Any resident Indian; maximum ₹15 lakh in a joint account"
+    },
+    {
+      "id": "scss",
+      "name": "Senior Citizens Savings Scheme",
+      "rate": 8.2,
+      "tenure": "5 years (extendable by 3 years)",
+      "minInvestment": 1000,
+      "maxInvestment": 3000000,
+      "interestPayout": "Quarterly",
+      "taxBenefit": "Section 80C",
+      "eligibility": "Age 60+ (55+ for retired civilian employees, 50+ for retired defence personnel)"
+    },
+    {
+      "id": "nsc",
+      "name": "National Savings Certificate (VIII Issue)",
+      "rate": 7.7,
+      "tenure": "5 years",
+      "minInvestment": 1000,
+      "maxInvestment": null,
+      "interestPayout": "Compounded annually, paid at maturity",
+      "taxBenefit": "Section 80C",
+      "eligibility": "Any resident Indian"
+    },
+    {
+      "id": "kvp",
+      "name": "Kisan Vikas Patra",
+      "rate": 7.5,
+      "tenure": "115 months (money doubles)",
+      "minInvestment": 1000,
+      "maxInvestment": null,
+      "interestPayout": "Compounded annually, paid at maturity",
+      "taxBenefit": null,
+      "eligibility": "Any resident Indian"
+    },
+    {
+      "id": "ppf",
+      "name": "Public Provident Fund",
+      "rate": 7.1,
+      "tenure": "15 years (extendable in 5-year blocks)",
+      "minInvestment": 500,
+      "maxInvestment": 150000,
+      "interestPayout": "Compounded annually, paid at maturity",
+      "taxBenefit": "Section 80C; interest and maturity tax-free (EEE)",
+      "eligibility": "Any resident Indian; limits are per financial year"
+    },
+    {
+      "id": "ssy",
+      "name": "Sukanya Samriddhi Yojana",
+      "rate": 8.2,
+      "tenure": "21 years from opening (deposits for 15 years)",
+      "minInvestment": 250,
+      "maxInvestment": 150000,
+      "interestPayout": "Compounded annually, paid at maturity",
+      "taxBenefit": "Section 80C; interest and maturity tax-free (EEE)",
+      "eligibility": "Girl child under 10, opened by a parent or guardian; limits are per financial year"
+    }
+  ]
+}
